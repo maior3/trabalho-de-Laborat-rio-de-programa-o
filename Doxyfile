@@ -1,25 +1,35 @@
+# Configuração da documentação técnica do projeto.
+PROJECT_NAME           = "Trabalho de Laboratório de Programação"
+PROJECT_BRIEF          = "Operações sobre vetores e matrizes em linguagem C"
+OUTPUT_DIRECTORY       = build
 
-PROJECT_NAME = "Trabalho de Laboratorio de Programacao"
-PROJECT_BRIEF = "Documentacao tecnica do projeto em linguagem C"
+INPUT                  = main.c operacoes.c operacoes.h docs/index.md
+FILE_PATTERNS          = *.c *.h *.md
+RECURSIVE              = YES
+EXCLUDE                = build
 
-OUTPUT_DIRECTORY = build
+USE_MDFILE_AS_MAINPAGE = docs/index.md
+MARKDOWN_SUPPORT       = YES
+AUTOLINK_SUPPORT       = YES
 
-INPUT = .
-FILE_PATTERNS = *.c *.h
-RECURSIVE = YES
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+OPTIMIZE_OUTPUT_FOR_C  = YES
 
-EXTRACT_ALL = YES
-EXTRACT_PRIVATE = YES
-EXTRACT_STATIC = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+HTML_DYNAMIC_MENUS     = YES
+GENERATE_TREEVIEW      = YES
 
-GENERATE_HTML = YES
-HTML_OUTPUT = html
-GENERATE_LATEX = NO
+HAVE_DOT               = YES
+DOT_IMAGE_FORMAT       = svg
+INTERACTIVE_SVG        = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
 
-HAVE_DOT = YES
-CALL_GRAPH = YES
-CALLER_GRAPH = YES
-
-QUIET = YES
-WARNINGS = YES
-WARN_IF_UNDOCUMENTED = YES
+QUIET                  = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_AS_ERROR          = NO
