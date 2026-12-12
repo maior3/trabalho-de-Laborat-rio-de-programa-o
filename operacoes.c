@@ -1,3 +1,10 @@
+/**
+ * @file operacoes.c
+ * @brief Implementação das operações sobre vetores e matrizes.
+ *
+ * Este módulo contém os cálculos utilizados pelo programa principal.
+ */
+
 #include "operacoes.h"
 #include <stdio.h>
 #include <stdlib.h>
