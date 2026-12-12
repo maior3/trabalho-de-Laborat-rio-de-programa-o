@@ -1,3 +1,11 @@
+/**
+ * @file main.c
+ * @brief Entrada do programa e interação com o utilizador.
+ *
+ * Lê o vetor inicial, apresenta o menu e encaminha as opções escolhidas
+ * para as funções do módulo de operações.
+ */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
@@ -11,8 +19,12 @@
 // Guarda os numeros num vetor de 10 posições (sao 10 elementos).
 // Verifica se os numeros são válidos e imprime os numeros escolhidos no final. (validação de entrada)
 
-
-
+/**
+ * @brief Executa o programa e gere o menu de operações.
+ * @param argc Número de argumentos recebidos na linha de comandos.
+ * @param argv Vetor de argumentos recebidos na linha de comandos.
+ * @return 0 quando o programa termina normalmente ou quando a entrada termina.
+ */
 int main(int argc, char *argv[]) //// Recebe os argumentos passados na linha de comandos
                 // int indica que a função devolve um inteiro. 
                 
@@ -277,7 +289,7 @@ int main(int argc, char *argv[]) //// Recebe os argumentos passados na linha de 
 
                 printf("\nMatriz 10x10 resultante do produto:\n"); // Escreve o titulo antes de mostrar a matriz
                 for (int i = 0; i < N; i++) { // Percorre cada linha da matriz 10x10
-                    for (int j = 0; j < N; j++) { // Percorre cada coluna da linha atual
+                    for (int j = 0; j < N; j++) { // Percorre cada coluna da matriz 10x10
                         printf("%4d ", matrizProduto[i][j]); // Imprime o valor da celula alinhado a 4 caracteres
                     }
                     printf("\n"); // Salta para a linha seguinte apos imprimir uma linha completa
